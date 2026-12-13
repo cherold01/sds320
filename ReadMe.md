@@ -17,11 +17,11 @@ The remaining notebooks document the prototyping process and are included for re
 - `data_availability.ipynb` checks data availability for the area and dates of interest.
 - `change_detection_mini.ipynb` compares several zero-shot change-detection algorithms.
 
-The following notebooks must be run in this order:
+The following notebooks must be run in the orde specified. They were used to prototype the final modeling pipeline.
 
 1. `data_loader.ipynb`
 2. `preprocessing.ipynb`
 3. `torchgeo.ipynb`
 4. `model_comparison.ipynb`
 
-These notebooks were used to prototype the final modeling pipeline.
+
