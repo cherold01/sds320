@@ -39,3 +39,5 @@ scripts/B2_rn50_moco_0099.pth
 scripts/B2_moco_rn50_0099_ckpt.pth
 notebooks/lightning_logs
 tmp
+nextsteps.txt
+.gitattributes
