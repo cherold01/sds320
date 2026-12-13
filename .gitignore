@@ -23,13 +23,14 @@ data/processed/*
 results/predictions/*
 !results/predictions/.gitkeep
 
+results/s0
+results/model_comparison/
+
 
 # model checkpoints
 
-/results / logs /*
-!/results / logs / .gitkeep
-!/results / predictions / .gitkeep
-
+results/logs/*
+!results/logs/.gitkeep
 
 # temporary outputs
 *.tmp
